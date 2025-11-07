@@ -1,0 +1,36 @@
+{
+  "name": "snowflake",
+  "description": "Snowflake data warehouse and cloud data platform. Use for SQL queries, data loading, warehouses, databases, data engineering, analytics, and cloud data management.",
+  "base_url": "https://docs.snowflake.com/en/",
+  "start_urls": [
+    "https://docs.snowflake.com/en/user-guide",
+    "https://docs.snowflake.com/en/sql-reference",
+    "https://docs.snowflake.com/en/user-guide/data-load",
+    "https://docs.snowflake.com/en/user-guide/querying",
+    "https://docs.snowflake.com/en/user-guide/tables",
+    "https://docs.snowflake.com/en/sql-reference/sql-all"
+  ],
+  "selectors": {
+    "main_content": "article",
+    "title": "h1",
+    "code_blocks": "pre code"
+  },
+  "url_patterns": {
+    "include": ["/user-guide/", "/sql-reference/", "/developer-guide/"],
+    "exclude": ["/release-notes/", "/other-resources/", "/search.html"]
+  },
+  "categories": {
+    "getting_started": ["getting-started", "intro", "quickstart", "tutorial"],
+    "sql_reference": ["sql-reference", "commands", "functions", "sql/"],
+    "data_loading": ["data-load", "loading", "copy", "put", "stage"],
+    "tables_views": ["tables", "views", "schema", "database"],
+    "warehouses": ["warehouse", "compute", "scaling"],
+    "queries": ["query", "select", "join", "performance"],
+    "security": ["security", "access-control", "authentication", "roles"],
+    "data_sharing": ["data-sharing", "share", "marketplace"],
+    "streams_tasks": ["streams", "tasks", "scheduling", "continuous"],
+    "administration": ["admin", "account", "monitoring", "resource"]
+  },
+  "rate_limit": 0.5,
+  "max_pages": 500
+}
